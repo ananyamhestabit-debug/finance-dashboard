@@ -48,7 +48,7 @@ export function BalanceTrendChart({ transactions }) {
 
 export function SpendingPieChart({ transactions }) {
   const data = getCategoryBreakdown(transactions);
-  const total = data.reduce((s, d) => s + d.value, 0);
+  //const total = data.reduce((s, d) => s + d.value, 0);
   return (
     <div className="chart-card">
       <h3 className="chart-card__title">Spending Breakdown <span className="badge">By Category</span></h3>
